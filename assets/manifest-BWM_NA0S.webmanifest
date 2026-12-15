@@ -1,0 +1,20 @@
+{
+  "name": "La Casetta Creativa",
+  "short_name": "Casetta",
+  "description": "Un diario digitale personale per ricette, lavoretti e appunti.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F4EC",
+  "theme_color": "#879B82",
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
